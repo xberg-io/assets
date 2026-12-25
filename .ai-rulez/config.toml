@@ -1,4 +1,3 @@
-
 version = "5.0"
 name = 'assets'
 description = 'Shared brand assets served over jsDelivr'
