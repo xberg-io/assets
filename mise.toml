@@ -4,8 +4,8 @@ lockfile = true
 lockfile_platforms = ["linux-x64", "linux-arm64", "macos-arm64", "windows-x64"]
 
 [tools]
-python = "3.15.2"
-uv = "0.13.10"
+python = "3.15.3"
+uv = "0.14.0"
 
 [tasks.test]
 description = "Test the brand asset check"
