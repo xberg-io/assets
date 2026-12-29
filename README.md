@@ -64,4 +64,4 @@ web-manifest icons that do not exist, and warns about brand files that differ fr
 
 ## License
 
-MIT © Kreuzberg, Inc. See [LICENSE](LICENSE).
+© Kreuzberg, Inc. All rights reserved: the brand assets are not open source. See [LICENSE](LICENSE).
